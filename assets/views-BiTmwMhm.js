@@ -1,0 +1,1 @@
+function e(){let e=new Map;return{open(t,n){return n!==`back`&&e.delete(t),e.get(t)},keep(t,n){e.set(t,n)}}}export{e as t};

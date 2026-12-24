@@ -1,0 +1,1 @@
+var e=e=>{e.stopPropagation(),e.preventDefault()},t;function n(n=350){typeof document<`u`&&(clearTimeout(t),document.addEventListener(`click`,e,!0),t=setTimeout(()=>document.removeEventListener(`click`,e,!0),n))}export{n as t};

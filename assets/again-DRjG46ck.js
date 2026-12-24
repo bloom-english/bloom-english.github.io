@@ -1,0 +1,1 @@
+async function e(e,n=()=>location.reload()){try{return await e()}catch(e){throw await t()&&n(),e}}async function t(){return(await navigator.serviceWorker?.getRegistration().catch(()=>void 0))?.active?!0:fetch(`./`,{cache:`no-store`}).then(e=>e.ok,()=>!1)}export{e as t};

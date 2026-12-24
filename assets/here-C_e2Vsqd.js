@@ -1,0 +1,1 @@
+import{bn as e}from"./index-COTgCAIB.js";var t=``.replace(/\/+$/,``),n=e(t!==``);export{t as n,n as t};

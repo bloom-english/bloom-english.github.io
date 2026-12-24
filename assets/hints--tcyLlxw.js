@@ -1,0 +1,1 @@
+import{en as e}from"./index-COTgCAIB.js";function t(e,t){return t===`on`||t!==`off`&&e===`a1`}function n(n){return t(n,e.value.hints)}export{n as t};

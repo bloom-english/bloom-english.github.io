@@ -1,0 +1,55 @@
+{
+ "version": 1,
+ "repo": "onnx-community/moonshine-base-ONNX",
+ "files": [
+  {
+   "path": "vendor/transformers.web.min.js",
+   "bytes": 469886
+  },
+  {
+   "path": "vendor/ort.wasm.min.mjs",
+   "bytes": 47967
+  },
+  {
+   "path": "vendor/ort-wasm-simd-threaded.mjs",
+   "bytes": 20856
+  },
+  {
+   "path": "vendor/ort-wasm-simd-threaded.wasm",
+   "bytes": 11133407
+  },
+  {
+   "path": "models/onnx-community/moonshine-base-ONNX/config.json",
+   "bytes": 922
+  },
+  {
+   "path": "models/onnx-community/moonshine-base-ONNX/generation_config.json",
+   "bytes": 147
+  },
+  {
+   "path": "models/onnx-community/moonshine-base-ONNX/preprocessor_config.json",
+   "bytes": 128
+  },
+  {
+   "path": "models/onnx-community/moonshine-base-ONNX/special_tokens_map.json",
+   "bytes": 3
+  },
+  {
+   "path": "models/onnx-community/moonshine-base-ONNX/tokenizer.json",
+   "bytes": 3761754
+  },
+  {
+   "path": "models/onnx-community/moonshine-base-ONNX/tokenizer_config.json",
+   "bytes": 135735
+  },
+  {
+   "path": "models/onnx-community/moonshine-base-ONNX/onnx/encoder_model_quantized.onnx",
+   "bytes": 20513063
+  },
+  {
+   "path": "models/onnx-community/moonshine-base-ONNX/onnx/decoder_model_merged_quantized.onnx",
+   "bytes": 42498870
+  }
+ ],
+ "total": 78582738
+}
